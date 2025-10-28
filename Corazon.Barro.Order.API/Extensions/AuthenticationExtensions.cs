@@ -38,10 +38,8 @@ namespace Corazon.Barro.ShoppingCart.API.Extensions
                     ValidateLifetime = true,
                     ValidateIssuerSigningKey = true,
                     ClockSkew = TimeSpan.Zero,
-                    //ValidIssuer = configuration["ApiSettings:JwtOptions:Issuer"],
-                    //ValidAudience = configuration["ApiSettings:JwtOptions:Audience"],
-                    ValidIssuer = "barro-auth-api",
-                    ValidAudience = "barro-client",
+                    ValidIssuer = configuration["ApiSettings:JwtOptions:Issuer"],
+                    ValidAudience = configuration["ApiSettings:JwtOptions:Audience"],
                     IssuerSigningKey = key,
                     RoleClaimType = ClaimTypes.Role
                 };
